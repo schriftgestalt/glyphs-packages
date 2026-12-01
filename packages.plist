@@ -4174,6 +4174,19 @@
 				screenshot = "https://raw.githubusercontent.com/rsztype/Plugins/main/Kinomat/Kinomat.png";
 			},
 			{
+				identifier = "edit-cap-corner-segment";
+				titles = {
+					en = "Edit Cap Corner Segment";
+				};
+				url = "https://github.com/rsztype/Plugins";
+				path = "Edit Cap Corner Segment/Edit Cap Corner Segment.glyphsReporter";
+				descriptions = {
+					en = "Right-click a glyph and choose *Edit Corner*, *Edit Cap* or *Edit Segment*: the `_corner`, `_cap` and `_segment` glyphs it uses open in the same tab, right next to the one you are drawing. Select a corner first and only that one opens. Switch it on in the *View* menu.";
+				};
+				donationURL = "https://ko-fi.com/beppeartz";
+				screenshot = "https://raw.githubusercontent.com/rsztype/Plugins/main/Edit%20Cap%20Corner%20Segment/EditCapCornerSegment.png";
+			},
+			{
 				titles = {
 					en = "Show OHno";
 				};
