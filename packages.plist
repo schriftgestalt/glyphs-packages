@@ -4174,6 +4174,20 @@
 				screenshot = "https://raw.githubusercontent.com/rsztype/Plugins/main/Kinomat/Kinomat.png";
 			},
 			{
+				identifier = "rsztype-history";
+				titles = {
+					en = "History";
+				};
+				url = "https://github.com/rsztype/Plugins";
+				path = "History/History.glyphsPlugin";
+				minGlyphsVersion = "4.0";
+				descriptions = {
+					en = "Photoshop's History panel for the glyph you are drawing (*Window > History*): every change becomes a named state with a small picture. Click one to go back, hover it to see its outline, or restore only the selected nodes from it (History Brush). Kept per layer and on disk, so it is still there tomorrow.";
+				};
+				donationURL = "https://ko-fi.com/beppeartz";
+				screenshot = "https://raw.githubusercontent.com/rsztype/Plugins/main/History/History.png";
+			},
+			{
 				titles = {
 					en = "Show OHno";
 				};
