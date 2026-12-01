@@ -2811,7 +2811,7 @@
 			},
 			{
 				dependencies = (
-					jkunicode,
+					jkUnicode,
 					vanilla
 				);
 				descriptions = {
@@ -3715,7 +3715,7 @@
 			{
 				dependencies = (
 					fontTools,
-					jkunicode
+					jkUnicode
 				);
 				descriptions = {
 					en = "*Corretto* is a versatile post-processing plugin that fine-tunes and fixes up your fonts each time you export them. Developers can add their own post-processing plugins to Corretto. Documentation: <https://corretto.kutilek.de/>";
@@ -4712,7 +4712,7 @@
 				};
 				url = "https://github.com/jenskutilek/Glyphs-Scripts";
 				dependencies = (
-					jkglyphshelpers
+					jkGlyphsHelpers
 				);
 			},
 			{
@@ -5322,7 +5322,7 @@
 				path = "lib/matplotlib";
 			},
 			{
-				identifier = jkglyphshelpers;
+				identifier = jkGlyphsHelpers;
 				hidden = 1;
 				archs = (
 					intel,
@@ -5338,7 +5338,7 @@
 				path = "src/jkGlyphsHelpers";
 			},
 			{
-				identifier = jkunicode;
+				identifier = jkUnicode;
 				hidden = 1;
 				archs = (
 					intel,
