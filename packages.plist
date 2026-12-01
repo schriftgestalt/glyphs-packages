@@ -4520,6 +4520,22 @@
 				screenshot = "https://raw.githubusercontent.com/fantastischlab/glyphs3_kerning_sand/main/screenshot.png";
 				minGlyphsVersion = "3.0";
 			},
+			{
+				dependencies = (
+					fontTools
+				);
+				descriptions = {
+					en = "*Better Static Export* modifies the Static export in the *File > Export* dialog. After export, it fixes potential issues in style linking (`name` IDs 1 and 2, `OS/2.fsSelection` and `head.macStyle`), and adds empty `fvar` and `DSIG` tables to desktop TTF exports for max Windows compatibility.";
+				};
+				donationURL = "https://ko-fi.com/mekkablue";
+				minVersion = "4000";
+				path = "BetterStaticExport.glyphsPlugin";
+				titles = {
+					en = "Better Static Export";
+				};
+				url = "https://github.com/mekkablue/BetterStaticExport";
+			},
+			
 			// *** INSERT NEW PLUG-INS ABOVE THIS LINE
 		);
 		scripts = (
