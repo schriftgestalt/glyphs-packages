@@ -4188,6 +4188,20 @@
 				screenshot = "https://raw.githubusercontent.com/rsztype/Plugins/main/Glyphstory/Glyphstory.png";
 			},
 			{
+				identifier = "rsztype-supercopy";
+				titles = {
+					en = "Supercopy";
+				};
+				url = "https://github.com/rsztype/Plugins";
+				path = "Supercopy/Supercopy.glyphsPlugin";
+				minGlyphsVersion = "4.0";
+				descriptions = {
+					en = "Right-click the selected glyphs, in the Edit View or the Font View, and choose *📋 Supercopy*: they are copied as real text instead of /glyphnames, so they paste into another font or any other app. Ligatures, conjuncts and positional forms go back to the characters they are made of, which makes it work well for complex scripts: Arabic (veh_yehbarree.ar.fina becomes ڤے), Hebrew, Devanagari and Bengali conjuncts (k_ssa-deva becomes क्ष), and Latin ligatures (f_f_i becomes ffi). Formerly a script in Resistenza Type Scripts.";
+				};
+				donationURL = "https://ko-fi.com/beppeartz";
+				screenshot = "https://raw.githubusercontent.com/rsztype/Plugins/main/Supercopy/SupercopyMenu.png";
+			},
+			{
 				titles = {
 					en = "Show OHno";
 				};
@@ -5171,7 +5185,7 @@
 			},
 			{
 				descriptions = {
-					en = "Scripts by Giuseppe Salerno (Resistenza Type):\n\n- ◣ **45°** — adds a node wherever a curve leans at 45° (or any angle), the way Glyphs adds one at the extremes, without moving the outline.\n\n- 👯 **MasterTwins** — clones one master into another, either the whole font or just the selected glyphs, choosing whether paths, components, anchors, metrics and hints travel.\n\n- 📮 **Postino** — delivers the selected glyphs to any of the other open fonts, filling every master of the destination.\n\n- ✂️ **ShortNames** — previews and applies short PostScript font names and file names for exportable instances.\n\n- 🔗 **StyleLinker** — previews and applies style linking (Bold/Italic/Bold Italic) for exportable instances.\n\n- 📋 **Supercopy** — copies the selected glyphs as real text, not /glyphnames, even ligatures and complex scripts.";
+					en = "Scripts by Giuseppe Salerno (Resistenza Type):\n\n- ◣ **45°** — adds a node wherever a curve leans at 45° (or any angle), the way Glyphs adds one at the extremes, without moving the outline.\n\n- 👯 **MasterTwins** — clones one master into another, either the whole font or just the selected glyphs, choosing whether paths, components, anchors, metrics and hints travel.\n\n- 📮 **Postino** — delivers the selected glyphs to any of the other open fonts, filling every master of the destination.\n\n- ✂️ **ShortNames** — previews and applies short PostScript font names and file names for exportable instances.\n\n- 🔗 **StyleLinker** — previews and applies style linking (Bold/Italic/Bold Italic) for exportable instances.";
 				};
 				donationURL = "https://ko-fi.com/beppeartz";
 				installName = rsztype;
