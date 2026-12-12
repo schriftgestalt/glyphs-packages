@@ -4563,6 +4563,150 @@
 				};
 				url = "https://github.com/mekkablue/BetterStaticExport";
 			},
+			{
+				titles = {
+					en = "RST Smart Corners";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Smart Corners/RSTSmartCorners.glyphsPlugin";
+				descriptions = {
+					en = "Rounded corners that stay editable. Select sharp corner nodes and choose *Path > RST Smart Corner*: each corner is drawn in blue, in every compatible master, and only becomes real nodes when you apply it. Drag the blue dot to change the radius, Shift-drag it for the tension, or type both in the palette.";
+					es = "Esquinas redondeadas que se pueden seguir ajustando. Con nodos de esquina seleccionados, *Trazados > RST Smart Corner* dibuja cada esquina en azul, en todos los másteres compatibles, y solo la convierte en nodos reales al aplicarla. Arrastrar el punto azul cambia el radio y, con Mayúsculas, la tensión; los dos valores también se pueden escribir en la paleta.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTSmartCorners.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+			},
+			{
+				titles = {
+					en = "RST Axis Components";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Axis Components/RSTAxisComponents.glyphsPlugin";
+				descriptions = {
+					en = "Components that show their base glyph at other axis values and stay components. Made for superiors, inferiors and the like: scale the figure down, move it up, and give it more weight from the palette, with a field and a slider per axis. Values beyond the masters extrapolate. Files open and export the same without the plugin.";
+					es = "Componentes que muestran su glifo base en otros valores de eje y siguen siendo componentes. Pensado para superiores, inferiores y similares: se achica la cifra, se sube y se le da más peso desde la paleta, con un campo y un deslizador por eje. Los valores fuera de los másteres se extrapolan. Los archivos se abren y se exportan igual sin el plugin.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTAxisComponents.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+			},
+			{
+				titles = {
+					en = "RST Change Weight";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Change Weight/RSTChangeWeight.glyphsPlugin";
+				descriptions = {
+					en = "Makes the selected glyphs bolder or lighter, with a live preview (*Filter > RST Change Weight*). Horizontal and vertical weight can be set together or separately, and the width, the height and the sidebearings can be kept. Applies to the current layer, the current master or all masters.";
+					es = "Engrosa o afina los glifos seleccionados, con vista previa en vivo (*Filtros > RST Change Weight*). El peso horizontal y el vertical se ajustan juntos o por separado, y se pueden mantener el ancho, la altura y el espaciado. Se aplica a la capa actual, al máster actual o a todos los másteres.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTChangeWeight.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+			},
+			{
+				titles = {
+					en = "RST Smart Italics";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Smart Italics/RSTSmartItalics.glyphsFilter";
+				descriptions = {
+					en = "Slants glyphs into italics, with a live preview (*Filter > RST Smart Italics*). It shears the outline by the italic angle and puts the sidebearings back along the slant, so the advance width stays. *Keep stems* thickens the vertical stems that slanting makes thinner.";
+					es = "Inclina los glifos para hacer itálicas, con vista previa en vivo (*Filtros > RST Smart Italics*). Inclina el contorno según el ángulo de itálica y repone el espaciado de cada glifo a lo largo de la inclinación, sin cambiar el ancho de avance. *Keep stems* engrosa las astas verticales, que al inclinar quedan más finas.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTSmartItalics.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+				maxVersion = "3799";
+				dependencies = (
+					vanilla
+				);
+			},
+			{
+				titles = {
+					en = "RST Smart Italics";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Smart Italics/RSTSmartItalicsG4.glyphsFilter";
+				descriptions = {
+					en = "Slants glyphs into italics, with a live preview (*Filter > RST Smart Italics*). It shears the outline by the italic angle and puts the sidebearings back along the slant, so the advance width stays. *Keep stems* thickens the vertical stems that slanting makes thinner, and *Cursivy* applies Glyphs’ own optical correction.";
+					es = "Inclina los glifos para hacer itálicas, con vista previa en vivo (*Filtros > RST Smart Italics*). Inclina el contorno según el ángulo de itálica y repone el espaciado de cada glifo a lo largo de la inclinación, sin cambiar el ancho de avance. *Keep stems* engrosa las astas verticales, que al inclinar quedan más finas, y *Cursivy* aplica la corrección óptica propia de Glyphs.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTSmartItalics.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+				minVersion = "4000";
+				dependencies = (
+					vanilla
+				);
+			},
+			{
+				titles = {
+					en = "RST Transform";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Transform/RSTTransform.glyphsFilter";
+				descriptions = {
+					en = "Translates, scales, slants and rotates the selected glyphs, with a live preview (*Filter > RST Transform*), around the metric line you choose as origin. Applies to the selection or to all masters.";
+					es = "Mueve, escala, inclina y rota los glifos seleccionados, con vista previa en vivo (*Filtros > RST Transform*), tomando como origen la línea de métricas que se elija. Se aplica a la selección o a todos los másteres.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTTransform.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+				dependencies = (
+					vanilla
+				);
+			},
+			{
+				titles = {
+					en = "RST Palette Manager";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Palette Manager/RSTPaletteManager.glyphsPlugin";
+				descriptions = {
+					en = "Reorder and hide the palettes of the right sidebar. Drag a palette by its title to move it, and click the eye in its title to hide it. *Window > RST Palette Manager* brings the hidden ones back.";
+					es = "Reordena y oculta las paletas de la barra lateral derecha. Cada paleta se mueve arrastrándola por su título y se oculta con el ojo que aparece en el título. *Ventana > RST Palette Manager* vuelve a mostrar las ocultas.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTPaletteManager.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+			},
+			{
+				titles = {
+					en = "RST Preview";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Preview/RSTPreview.glyphsPlugin";
+				descriptions = {
+					en = "A text window that previews masters and instances of several open fonts together, for example Regular and Italic in the same paragraph (*Window > RST Preview*). Type as in a text editor and give each selection its own master or instance. It updates by itself while you edit the fonts.";
+					es = "Una ventana de texto que muestra juntos másteres e instancias de varias fuentes abiertas, por ejemplo Regular e Italic en el mismo párrafo (*Ventana > RST Preview*). Se escribe como en un editor de texto y cada selección puede tener su propio máster o instancia. Se actualiza sola mientras se editan las fuentes.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTPreview.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+				dependencies = (
+					fontTools
+				);
+			},
+			{
+				titles = {
+					en = "RST Collab";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Collab/RSTCollab.glyphsPalette";
+				descriptions = {
+					en = "Work on one font with other people at the same time! One person hosts the font and saves it; the others join and edit the same glyphs. Everybody sees the others’ cursor, selection and messages. Sessions can run on the local network (wifi) or remotely through a relay server of your own, encrypted between the plugins. Everybody needs the same version of Glyphs 3 or 4.";
+					es = "Para trabajar todos en la misma fuente al mismo tiempo. Una persona abre la sesión con la fuente (host) y es quien la guarda, las demás se suman y editan los mismos glifos. Todos ven el cursor, la selección y los mensajes de los demás. Las sesiones funcionan en la red local (wifi) o a distancia, a través de un servidor propio, con todo cifrado entre los plugins. Todos necesitan la misma versión de Glyphs 3 o 4.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTCollab.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+			},
+			{
+				titles = {
+					en = "RST Collector";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Collector/RSTCollector.glyphsPlugin";
+				descriptions = {
+					en = "Keeps a log of your work in Glyphs: active time per glyph, time spent drawing, spacing and kerning, work sessions and the commands used. *Window > RST Collector > Report* builds a page with the months and years recorded. The data stays on your Mac.";
+					es = "Lleva un registro del trabajo hecho en Glyphs: tiempo activo por glifo, tiempo de dibujo, de espaciado y de kerning, sesiones de trabajo y comandos usados. *Ventana > RST Collector > Report* arma una página con los meses y años registrados. Los datos no salen de la Mac.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTCollector.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+			},
 			
 			// *** INSERT NEW PLUG-INS ABOVE THIS LINE
 		);
@@ -5033,8 +5177,10 @@
 			},
 			{
 				descriptions = {
-					en = "Collection of scripts designed to streamline workflows, by Uruguayan foundry Reset Type Studio.";
+					en = "Scripts by Fernando Díaz (Reset Type Studio):\n\n- 💫 **Bracket Layers → Alternate Glyphs** — converts bracket layers to the Switching Shapes method (alternate glyphs, feature code and instance parameters), so the font also works in Adobe apps.\n\n- 🗂️ **New Tab / Report Glyphs containing Bracket Layers** — shows every glyph that has bracket layers, and the glyphs that use them as components, in a new tab or as a report.\n\n- 🔁 **Component Swapper** — replaces one component with another in all masters of the selected glyphs.\n\n- 💥 **Decompose Specific Components** — decomposes only the component you name, in all masters, and leaves the others alone.\n\n- 🎁 **Trial Font Maker** — exports trial versions of all open fonts, with a prefix in the names, a reduced glyph set and no features, without touching your files.\n\n- 🔎 **RST TypeInspector** — exports the font and checks it with FontSpector and the Type Network profile, on a page that runs on your Mac.\n\n- 📊 **Copy Axis Coordinates to Location** — adds the Axis Location parameter to every master and instance, filled with their axis coordinates.\n\n- 🪪 **Set Font Info (Custom or Retail)** — fills Font Info with the standard data of your foundry (copyright, trademark, license, vertical metrics, stems, style linking and export settings) and shows the result before applying it.\n\n- ⚙️ **Set TTFAutohint Options Automatically** — adds the TTFAutohint options to every static instance from a preset, with the fallback stem width measured for each one.\n\n- 📐 **Perpendicular Guides** — adds guides across the selected segments or nodes, and through the center of the selected components.\n\n- 🧨 **Delete KernOn / KernOff** — deletes all kerning pairs and kerning groups, to start kerning from scratch.\n\n- 🕳️ **Delete '(empty)' Layers** — deletes the unnamed non-master layers that can break other scripts.\n\n- 🔓 **Decompose Metrics** — turns metrics keys and formulas into plain numbers.\n\n- 🔼 **Space Superiors, Inferiors, Numerators and Denominators** — sets their metrics keys to 70% of the base glyph.\n\n- 🔪 **Auto Sharpen / Sharpen Selected Rounded Corners** — converts small rounded corners into sharp ones, either all the ones it finds or just the selected ones.\n\n- ⚖️ **Compatibility Check (Node Report)** — reports the paths, nodes and handles of every master and points to where the structure starts to differ.\n\n- 🩹 **Kink Fixer** — fixes the interpolation kink of the selected smooth nodes in the other masters, taking the current layer as the right one.\n\n- 📍 **Nodes At Extremes (Italics)** — adds the missing nodes at extremes and removes the diagonal nodes left after slanting, keeping the shape.\n\n- 🔘 **Node Duplicator** — duplicates the selected nodes in the current layer or in all masters, with two retracted handles if you want.\n\n- 🧽 **Delete Selection (all Masters)** — deletes the selected nodes, paths, components and anchors from every master of the glyph.\n\n- 🧠 **Smart Components** — turns the components of the selected glyphs into smart components with one axis per font axis, sets their values per master, or turns them back into normal components.";
+					es = "Scripts de Fernando Díaz (Reset Type Studio):\n\n- 💫 **Bracket Layers → Alternate Glyphs** — convierte las capas de corchete al método Switching Shapes (glifos alternativos, código de features y parámetros de instancias), para que la fuente también funcione en las aplicaciones de Adobe.\n\n- 🗂️ **New Tab / Report Glyphs containing Bracket Layers** — muestra todos los glifos que tienen capas de corchete, y los que los usan como componentes, en una pestaña nueva o en un informe.\n\n- 🔁 **Component Swapper** — reemplaza un componente por otro en todos los másteres de los glifos seleccionados.\n\n- 💥 **Decompose Specific Components** — descompone solo el componente que le indiques, en todos los másteres, y deja los demás como están.\n\n- 🎁 **Trial Font Maker** — exporta versiones de prueba de todas las fuentes abiertas, con un prefijo en los nombres, un juego de glifos reducido y sin features, sin tocar tus archivos.\n\n- 🔎 **RST TypeInspector** — exporta la fuente y la revisa con FontSpector y el perfil de Type Network, en una página que corre en tu Mac.\n\n- 📊 **Copy Axis Coordinates to Location** — agrega el parámetro Axis Location a cada máster e instancia, con sus coordenadas de eje.\n\n- 🪪 **Set Font Info (Custom or Retail)** — completa Font Info con los datos estándar de tu fundición (copyright, marca, licencia, métricas verticales, astas, enlace de estilos y opciones de exportación) y muestra el resultado antes de aplicarlo.\n\n- ⚙️ **Set TTFAutohint Options Automatically** — agrega las opciones de TTFAutohint a cada instancia estática a partir de un preajuste, con el ancho de asta de reserva medido en cada una.\n\n- 📐 **Perpendicular Guides** — agrega guías que cruzan los segmentos o nodos seleccionados, y que pasan por el centro de los componentes seleccionados.\n\n- 🧨 **Delete KernOn / KernOff** — borra todos los pares y grupos de kerning, para empezar el kerning de cero.\n\n- 🕳️ **Delete '(empty)' Layers** — borra las capas sin nombre que no son de máster y que pueden romper otros scripts.\n\n- 🔓 **Decompose Metrics** — convierte las claves y fórmulas de métricas en números.\n\n- 🔼 **Space Superiors, Inferiors, Numerators and Denominators** — pone sus claves de métricas al 70 % del glifo base.\n\n- 🔪 **Auto Sharpen / Sharpen Selected Rounded Corners** — convierte las esquinas redondeadas chicas en esquinas vivas: todas las que encuentra o solo las seleccionadas.\n\n- ⚖️ **Compatibility Check (Node Report)** — informa los trazados, nodos y manejadores de cada máster y señala dónde empieza a diferir la estructura.\n\n- 🩹 **Kink Fixer** — corrige el quiebre de interpolación de los nodos suaves seleccionados en los otros másteres, tomando la capa actual como la correcta.\n\n- 📍 **Nodes At Extremes (Italics)** — agrega los nodos que faltan en los extremos y quita los nodos diagonales que quedan después de inclinar, conservando la forma.\n\n- 🔘 **Node Duplicator** — duplica los nodos seleccionados en la capa actual o en todos los másteres, con dos manejadores retraídos si querés.\n\n- 🧽 **Delete Selection (all Masters)** — borra los nodos, trazados, componentes y anclas seleccionados de todos los másteres del glifo.\n\n- 🧠 **Smart Components** — convierte los componentes de los glifos seleccionados en componentes inteligentes con un eje por cada eje de la fuente, les pone valores por máster, o los vuelve componentes normales.";
 				};
+				donationURL = "https://ko-fi.com/ferfolio";
 				installName = "Reset Type";
 				titles = {
 					en = "Scripts by Reset Type Studio";
