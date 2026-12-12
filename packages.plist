@@ -4563,6 +4563,150 @@
 				};
 				url = "https://github.com/mekkablue/BetterStaticExport";
 			},
+			{
+				titles = {
+					en = "RST Smart Corners";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Smart Corners/RSTSmartCorners.glyphsPlugin";
+				descriptions = {
+					en = "Rounded corners that stay editable. Select sharp corner nodes and choose *Path > RST Smart Corner*: each corner is drawn in blue, in every compatible master, and only becomes real nodes when you apply it. Drag the blue dot to change the radius, Shift-drag it for the tension, or type both in the palette.";
+					es = "Esquinas redondeadas que se pueden seguir ajustando. Con nodos de esquina seleccionados, *Trazados > RST Smart Corner* dibuja cada esquina en azul, en todos los másteres compatibles, y solo la convierte en nodos reales al aplicarla. Arrastrar el punto azul cambia el radio y, con Mayúsculas, la tensión; los dos valores también se pueden escribir en la paleta.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTSmartCorners.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+			},
+			{
+				titles = {
+					en = "RST Axis Components";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Axis Components/RSTAxisComponents.glyphsPlugin";
+				descriptions = {
+					en = "Components that show their base glyph at other axis values and stay components. Made for superiors, inferiors and the like: scale the figure down, move it up, and give it more weight from the palette, with a field and a slider per axis. Values beyond the masters extrapolate. Files open and export the same without the plugin.";
+					es = "Componentes que muestran su glifo base en otros valores de eje y siguen siendo componentes. Pensado para superiores, inferiores y similares: se achica la cifra, se sube y se le da más peso desde la paleta, con un campo y un deslizador por eje. Los valores fuera de los másteres se extrapolan. Los archivos se abren y se exportan igual sin el plugin.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTAxisComponents.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+			},
+			{
+				titles = {
+					en = "RST Change Weight";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Change Weight/RSTChangeWeight.glyphsPlugin";
+				descriptions = {
+					en = "Makes the selected glyphs bolder or lighter, with a live preview (*Filter > RST Change Weight*). Horizontal and vertical weight can be set together or separately, and the width, the height and the sidebearings can be kept. Applies to the current layer, the current master or all masters.";
+					es = "Engrosa o afina los glifos seleccionados, con vista previa en vivo (*Filtros > RST Change Weight*). El peso horizontal y el vertical se ajustan juntos o por separado, y se pueden mantener el ancho, la altura y el espaciado. Se aplica a la capa actual, al máster actual o a todos los másteres.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTChangeWeight.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+			},
+			{
+				titles = {
+					en = "RST Smart Italics";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Smart Italics/RSTSmartItalics.glyphsFilter";
+				descriptions = {
+					en = "Slants glyphs into italics, with a live preview (*Filter > RST Smart Italics*). It shears the outline by the italic angle and puts the sidebearings back along the slant, so the advance width stays. *Keep stems* thickens the vertical stems that slanting makes thinner.";
+					es = "Inclina los glifos para hacer itálicas, con vista previa en vivo (*Filtros > RST Smart Italics*). Inclina el contorno según el ángulo de itálica y repone el espaciado de cada glifo a lo largo de la inclinación, sin cambiar el ancho de avance. *Keep stems* engrosa las astas verticales, que al inclinar quedan más finas.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTSmartItalics.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+				maxVersion = "3799";
+				dependencies = (
+					vanilla
+				);
+			},
+			{
+				titles = {
+					en = "RST Smart Italics";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Smart Italics/RSTSmartItalicsG4.glyphsFilter";
+				descriptions = {
+					en = "Slants glyphs into italics, with a live preview (*Filter > RST Smart Italics*). It shears the outline by the italic angle and puts the sidebearings back along the slant, so the advance width stays. *Keep stems* thickens the vertical stems that slanting makes thinner, and *Cursivy* applies Glyphs’ own optical correction.";
+					es = "Inclina los glifos para hacer itálicas, con vista previa en vivo (*Filtros > RST Smart Italics*). Inclina el contorno según el ángulo de itálica y repone el espaciado de cada glifo a lo largo de la inclinación, sin cambiar el ancho de avance. *Keep stems* engrosa las astas verticales, que al inclinar quedan más finas, y *Cursivy* aplica la corrección óptica propia de Glyphs.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTSmartItalics.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+				minVersion = "4000";
+				dependencies = (
+					vanilla
+				);
+			},
+			{
+				titles = {
+					en = "RST Transform";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Transform/RSTTransform.glyphsFilter";
+				descriptions = {
+					en = "Translates, scales, slants and rotates the selected glyphs, with a live preview (*Filter > RST Transform*), around the metric line you choose as origin. Applies to the selection or to all masters.";
+					es = "Mueve, escala, inclina y rota los glifos seleccionados, con vista previa en vivo (*Filtros > RST Transform*), tomando como origen la línea de métricas que se elija. Se aplica a la selección o a todos los másteres.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTTransform.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+				dependencies = (
+					vanilla
+				);
+			},
+			{
+				titles = {
+					en = "RST Palette Manager";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Palette Manager/RSTPaletteManager.glyphsPlugin";
+				descriptions = {
+					en = "Reorder and hide the palettes of the right sidebar. Drag a palette by its title to move it, and click the eye in its title to hide it. *Window > RST Palette Manager* brings the hidden ones back.";
+					es = "Reordena y oculta las paletas de la barra lateral derecha. Cada paleta se mueve arrastrándola por su título y se oculta con el ojo que aparece en el título. *Ventana > RST Palette Manager* vuelve a mostrar las ocultas.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTPaletteManager.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+			},
+			{
+				titles = {
+					en = "RST Preview";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Preview/RSTPreview.glyphsPlugin";
+				descriptions = {
+					en = "A text window that previews masters and instances of several open fonts together, for example Regular and Italic in the same paragraph (*Window > RST Preview*). Type as in a text editor and give each selection its own master or instance. It updates by itself while you edit the fonts.";
+					es = "Una ventana de texto que muestra juntos másteres e instancias de varias fuentes abiertas, por ejemplo Regular e Italic en el mismo párrafo (*Ventana > RST Preview*). Se escribe como en un editor de texto y cada selección puede tener su propio máster o instancia. Se actualiza sola mientras se editan las fuentes.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTPreview.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+				dependencies = (
+					fontTools
+				);
+			},
+			{
+				titles = {
+					en = "RST Collab";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Collab/RSTCollab.glyphsPalette";
+				descriptions = {
+					en = "Work on one font with other people at the same time! One person hosts the font and saves it; the others join and edit the same glyphs. Everybody sees the others’ cursor, selection and messages. Sessions can run on the local network (wifi) or remotely through a relay server of your own, encrypted between the plugins. Everybody needs the same version of Glyphs 3 or 4.";
+					es = "Para trabajar todos en la misma fuente al mismo tiempo. Una persona abre la sesión con la fuente (host) y es quien la guarda, las demás se suman y editan los mismos glifos. Todos ven el cursor, la selección y los mensajes de los demás. Las sesiones funcionan en la red local (wifi) o a distancia, a través de un servidor propio, con todo cifrado entre los plugins. Todos necesitan la misma versión de Glyphs 3 o 4.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTCollab.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+			},
+			{
+				titles = {
+					en = "RST Collector";
+				};
+				url = "https://github.com/Reset-Type-Studio/Glyphs-Plugins";
+				path = "RST Collector/RSTCollector.glyphsPlugin";
+				descriptions = {
+					en = "Keeps a log of your work in Glyphs: active time per glyph, time spent drawing, spacing and kerning, work sessions and the commands used. *Window > RST Collector > Report* builds a page with the months and years recorded. The data stays on your Mac.";
+					es = "Lleva un registro del trabajo hecho en Glyphs: tiempo activo por glifo, tiempo de dibujo, de espaciado y de kerning, sesiones de trabajo y comandos usados. *Ventana > RST Collector > Report* arma una página con los meses y años registrados. Los datos no salen de la Mac.";
+				};
+				screenshot = "https://raw.githubusercontent.com/Reset-Type-Studio/Glyphs-Plugins/main/images/RSTCollector.png";
+				donationURL = "https://ko-fi.com/ferfolio";
+			},
 			
 			// *** INSERT NEW PLUG-INS ABOVE THIS LINE
 		);
