@@ -4573,7 +4573,7 @@
 					pt = "Movimento de nós";
 				};
 				descriptions = {
-					en = "*View → Show Nodes Movement* • See how every node travels between your masters. Turn on the eye icon of any master in the Layers panel and arrows show how each node moves from master to master, ending at the master you are editing. Each master gets its own outline color. Select nodes to focus on their movement. In Glyphs 4, the arrows also follow the Font Axes sliders.";
+					en = "*View → Show Nodes Movement* • See how every node travels between your masters. Turn on the eye icon of any master in the Layers panel and arrows show how each node moves from master to master, ending at the master you are editing. Each master gets its own arrow color, and the first master gets a soft fill. Select nodes to focus on their movement. In Glyphs 4, the arrows also follow the Font Axes sliders.";
 				};
 				url = "https://github.com/yazeedomar/Nodes-Movement";
 				path = "Nodes Movement.glyphsReporter";
