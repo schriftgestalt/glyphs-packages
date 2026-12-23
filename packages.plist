@@ -5455,6 +5455,19 @@
 				};
 				minVersion = "4000";
 			},
+			{
+			    identifier = "enhanced-center-guideline";
+			    titles = {
+			        en = "Enhanced Center Guideline";
+			    };
+			    url = "https://github.com/Accentype-Foundry/glyphs-centerguideline-plugin";
+			    path = "EnhancedCenterGuideline.glyphsPlugin;
+			    descriptions = {
+			        en = "Creates centered horizontal, vertical, and diagonal guidelines between selected nodes and guides. Available via *Edit > Enhanced Center Guideline*.";
+			    };
+			    screenshot = "https://raw.githubusercontent.com/Accentype-Foundry/glyphs-centerguideline-plugin/main/assets/images/centerguideline.png";
+			    minGlyphsVersion = "3.2";
+			},
 		);
 	};
 }
