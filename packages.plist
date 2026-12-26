@@ -4563,7 +4563,35 @@
 				};
 				url = "https://github.com/mekkablue/BetterStaticExport";
 			},
-			
+			{
+				titles = {
+					en = "Nibb";
+				};
+				url = "https://github.com/serebracode/nibb-for-glyphs";
+				path = "Nibb.glyphsPlugin";
+				descriptions = {
+					en = "Draw calligraphic strokes with the *Nibb* tool, using an adjustable oval nib that produces editable, closed Bézier outlines (paid, with a 60-day free trial).";
+				};
+				screenshot = "https://raw.githubusercontent.com/serebracode/nibb-for-glyphs/main/assets/nibb-interface.png";
+				minVersion = "3000";
+				maxVersion = "3999";
+				archs = (arm);
+				minSystemVersion = "12.0";
+			},
+			{
+				titles = {
+					en = "Nibb";
+				};
+				url = "https://github.com/serebracode/nibb-for-glyphs";
+				path = "Nibb.glyphsTool";
+				descriptions = {
+					en = "Draw calligraphic strokes with the *Nibb* tool, using an adjustable oval nib that produces editable, closed Bézier outlines (paid, with a 60-day free trial).";
+				};
+				screenshot = "https://raw.githubusercontent.com/serebracode/nibb-for-glyphs/main/assets/nibb-interface.png";
+				minVersion = "4000";
+				archs = (arm);
+				minSystemVersion = "12.0";
+			},
 			// *** INSERT NEW PLUG-INS ABOVE THIS LINE
 		);
 		scripts = (
